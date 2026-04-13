@@ -1,14 +1,11 @@
 <?php
 
 /**
- * Obtiene una lista de tareas predefinidas.
- *
- * Esta función devuelve un array con varias tareas de ejemplo
- * para mostrar el funcionamiento básico del proyecto.
+ * Obtiene una lista de tareas.
  *
  * @author David Gonzalez
  * @version 1.0
- * @return array Lista de tareas disponibles.
+ * @return array
  */
 function obtenerTareas() {
     return [
@@ -19,16 +16,25 @@ function obtenerTareas() {
 }
 
 /**
- * Cuenta cuántas tareas hay en la lista.
- *
- * Recibe un array de tareas y devuelve el número total
- * de elementos almacenados.
+ * Cuenta las tareas.
  *
  * @author David Gonzalez
  * @version 1.0
- * @param array $tareas Lista de tareas.
- * @return int Número total de tareas.
+ * @param array $tareas
+ * @return int
  */
 function contarTareas(array $tareas) {
     return count($tareas);
+}
+
+/**
+ * Añade una nueva tarea.
+ *
+ * @param array $tareas
+ * @param string $nuevaTarea
+ * @return array
+ */
+function anadirTarea(array $tareas, string $nuevaTarea) {
+    $tareas[] = $nuevaTarea;
+    return $tareas;
 }
